@@ -1,0 +1,10 @@
+{
+  "itemGroup.axiomspawners": "Axiom Spawners",
+  "block.axiomspawners.axiom_spawner": "Axiom Spawner",
+  "item.axiomspawners.axiom_spawner": "Axiom Spawner",
+  "item.axiomspawners.mob_card": "Mob Card",
+  "item.axiomspawners.speed_upgrade_tier_1": "Speed Upgrade (Tier 1)",
+  "item.axiomspawners.speed_upgrade_tier_2": "Speed Upgrade (Tier 2)",
+  "item.axiomspawners.slot_upgrade_tier_1": "Slot Upgrade (Tier 1)",
+  "item.axiomspawners.slot_upgrade_tier_2": "Slot Upgrade (Tier 2)"
+}

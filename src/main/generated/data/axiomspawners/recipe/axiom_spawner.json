@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "pattern": [
+    "D"
+  ],
+  "result": {
+    "count": 1,
+    "id": "axiomspawners:axiom_spawner"
+  }
+}
